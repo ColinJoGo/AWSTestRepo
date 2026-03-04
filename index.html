@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Hello World — v3</title>
+<title>Sauce is a BITCH! — v4</title>
 <style>
   @import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@700&family=Space+Mono&display=swap');
   * { margin:0; padding:0; box-sizing:border-box; }
@@ -67,8 +67,8 @@ function samplePoints(){
   var W=900,H=340;off.width=W;off.height=H;
   var oc=off.getContext('2d');oc.clearRect(0,0,W,H);
   oc.fillStyle='#fff';oc.textAlign='center';oc.textBaseline='middle';
-  oc.font='900 '+Math.floor(H*0.44)+'px Georgia,serif';
-  oc.fillText('Hello',W/2,H*0.28);oc.fillText('World',W/2,H*0.76);
+  oc.font='900 '+Math.floor(H*0.36)+'px Georgia,serif';
+  oc.fillText('Sauce is a',W/2,H*0.28);oc.fillText('BITCH!',W/2,H*0.76);
   var data=oc.getImageData(0,0,W,H).data,pts=[],step=3;
   for(var y=0;y<H;y+=step)for(var x=0;x<W;x+=step)if(data[(y*W+x)*4+3]>100)pts.push({bx:x/W,by:y/H});
   return pts;
